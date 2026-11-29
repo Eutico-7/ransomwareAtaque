@@ -1,0 +1,2 @@
+Documento de teste seguro.
+Este arquivo pode ser bloqueado e desbloqueado.
